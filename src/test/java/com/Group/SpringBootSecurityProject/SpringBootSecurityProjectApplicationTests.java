@@ -1,0 +1,13 @@
+package com.Group.SpringBootSecurityProject;
+
+import org.junit.jupiter.api.Test;
+import org.springframework.boot.test.context.SpringBootTest;
+
+@SpringBootTest
+class SpringBootSecurityProjectApplicationTests {
+
+	@Test
+	void contextLoads() {
+	}
+
+}
